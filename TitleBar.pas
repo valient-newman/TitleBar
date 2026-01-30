@@ -82,7 +82,6 @@
   Corrections were tested in Delphi 2007, 2009 environment.
   Date last modified by Newman:  January 30, 2025
 
-  Valient Newman <valient.newman@proton.me>
   My Github Repository <https://github.com/valient-newman>
 
   TitleBar v2.01
