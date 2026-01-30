@@ -7,8 +7,6 @@
   Simple corrections brought in TTitleBar by Valient Newman in an attempt to revive
   an old project and to make the component meet the requirements of Delphi 6 and higher.
 
-  This file was made by Valient Newman to comply with Delphi 6 and higher requirements.
-
   Corrections were tested in Delphi 2007, 2009 environment.
   Date last modified by Newman:  January 30, 2025
 
